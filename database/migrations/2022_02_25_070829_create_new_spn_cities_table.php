@@ -14,6 +14,7 @@ class CreateNewSpnCitiesTable extends Migration
             $table->id();
             $table->string('name');
             $table->integer('state_id');
+            $table->integer('country_id')->nullable();
         });
 
 

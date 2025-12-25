@@ -16,8 +16,8 @@ class RemoveUniqueFromCategory extends Migration
     {
         try {
             Schema::table('categories', function (Blueprint $table) {
-                $table->dropUnique(['name']);
-                $table->dropIndex(['name']);
+                // $table->dropUnique(['name']);
+                // $table->dropIndex(['name']);
             });
         } catch (\Exception $e) {
             Log::error($e);
